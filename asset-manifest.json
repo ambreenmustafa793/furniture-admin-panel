@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.js": "/furniture-admin-panel/static/js/main.b0039586.js",
+    "static/js/762.c6c1b68b.chunk.js": "/furniture-admin-panel/static/js/762.c6c1b68b.chunk.js",
+    "static/js/557.57b728b8.chunk.js": "/furniture-admin-panel/static/js/557.57b728b8.chunk.js",
+    "static/js/239.9dcf154f.chunk.js": "/furniture-admin-panel/static/js/239.9dcf154f.chunk.js",
+    "static/js/213.f4a6f123.chunk.js": "/furniture-admin-panel/static/js/213.f4a6f123.chunk.js",
+    "static/js/455.58a2a7fc.chunk.js": "/furniture-admin-panel/static/js/455.58a2a7fc.chunk.js",
+    "index.html": "/furniture-admin-panel/index.html",
+    "main.b0039586.js.map": "/furniture-admin-panel/static/js/main.b0039586.js.map",
+    "762.c6c1b68b.chunk.js.map": "/furniture-admin-panel/static/js/762.c6c1b68b.chunk.js.map",
+    "557.57b728b8.chunk.js.map": "/furniture-admin-panel/static/js/557.57b728b8.chunk.js.map",
+    "239.9dcf154f.chunk.js.map": "/furniture-admin-panel/static/js/239.9dcf154f.chunk.js.map",
+    "213.f4a6f123.chunk.js.map": "/furniture-admin-panel/static/js/213.f4a6f123.chunk.js.map",
+    "455.58a2a7fc.chunk.js.map": "/furniture-admin-panel/static/js/455.58a2a7fc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.b0039586.js"
+  ]
+}
